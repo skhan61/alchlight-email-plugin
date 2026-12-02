@@ -50,7 +50,7 @@ dev = [
     # `tools.clean_install` checks the install steps on a clean home and saves each one's real
     # terminal output as SVG for docs/.
     "rich==15.0.0",
-    "ruff==0.17.4",
+    "ruff==0.17.5",
 ]
 
 # Coverage-guided fuzzing of the mail and file parsers (fuzz/, .github/workflows/fuzz.yml).
